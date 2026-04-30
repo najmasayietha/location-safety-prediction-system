@@ -1,0 +1,125 @@
+.sos-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.sos-modal {
+  background: linear-gradient(145deg, #0d2218, #0a1f15);
+  border: 1px solid rgba(15, 220, 140, 0.2);
+  border-radius: 20px;
+  padding: 40px 36px;
+  width: 380px;
+  max-width: 90vw;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.sos-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+  animation: ring 1s ease infinite;
+  display: inline-block;
+}
+
+@keyframes ring {
+  0%   { transform: rotate(0deg);   }
+  10%  { transform: rotate(15deg);  }
+  20%  { transform: rotate(-15deg); }
+  30%  { transform: rotate(10deg);  }
+  40%  { transform: rotate(-10deg); }
+  50%  { transform: rotate(0deg);   }
+  100% { transform: rotate(0deg);   }
+}
+
+
+.sos-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 8px 0;
+}
+
+.sos-subtitle {
+  font-size: 16px;
+  color: #cbd5e1;
+  margin: 0 0 12px 0;
+}
+
+.sos-desc {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0 0 28px 0;
+}
+
+
+.sos-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.sos-send-btn {
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #ff1a1a, #b30000);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 130px;
+}
+
+.sos-send-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ff3333, #cc0000);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 0, 0, 0.4);
+}
+
+.sos-send-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.sos-cancel-btn {
+  padding: 12px 32px;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 15px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 100px;
+}
+
+.sos-cancel-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+}
+
+.sos-cancel-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

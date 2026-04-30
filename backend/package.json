@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5",
+    "node-fetch": "^3.3.2",
+    "twilio": "^5.13.1"
+  }
+}
